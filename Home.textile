@@ -1,0 +1,6 @@
+Welcome to the DATA_STRUCTURE_PY3 wiki!
+Python3: Data Structure and Algorithm 
+        * "Bubble sort":https://repl.it/@Nikkethan/BubbleSort#main.py
+        * "Merge Sort":https://repl.it/@Nikkethan/MergeSort#main.py
+        * "Merge Sort - without creating new List":https://repl.it/@Nikkethan/MergeSortwithoutNewList#main.py
+        * "Quick Sort":https://repl.it/@Nikkethan/QuickSort#main.py
